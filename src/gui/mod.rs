@@ -54,10 +54,10 @@ fn slint_color_component_arr<I: IntoIterator<Item = tiny_skia::Color>>(a: I) -> 
 fn browse_for_rom_dialog(for_2x: bool) -> Option<String> {
     let file = if !for_2x {
         FileDialog::new()
-            .add_filter("All supported formats", &["gb", "gbs", "vgm", "vgz", "vgm.gz"])
+            .add_filter("All supported formats", &["gb", "gbs", "vgm", "vgz"])
             .add_filter("LSDj ROMs", &["gb"])
             .add_filter("GameBoy Sound Files", &["gbs"])
-            .add_filter("VGM Log Files", &["vgm", "vgz", "vgm.gz"])
+            .add_filter("VGM Log Files", &["vgm", "vgz"])
     } else {
         FileDialog::new()
             .add_filter("LSDj ROMs", &["gb"])
